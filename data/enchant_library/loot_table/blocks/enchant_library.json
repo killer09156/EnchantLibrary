@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": { "type": "minecraft:survives_explosion" },
+      "entries": [{ "type": "minecraft:item", "name": "enchant_library:enchant_library" }],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "enchant_library:blocks/enchant_library"
+}

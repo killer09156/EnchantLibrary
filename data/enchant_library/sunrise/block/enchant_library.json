@@ -1,0 +1,4 @@
+{
+  "template": "minecraft:obsidian",
+  "properties": { "hardness": 3.0, "light": 7 }
+}

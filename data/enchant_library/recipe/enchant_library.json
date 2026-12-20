@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["OOO", "ODO", "OOO"],
+  "key": { "O": "minecraft:obsidian", "D": "minecraft:diamond" },
+  "result": { "id": "enchant_library:enchant_library" }
+}
